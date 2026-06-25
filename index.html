@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dee's Lens | Photography by Dee</title>
+  <meta name="description"
+    content="Dee's Lens – Capturing life's most beautiful moments through the art of photography. Weddings, birthdays, events and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" aria-label="Dee's Lens Home">
+        <div class="logo-icon">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="22" cy="22" r="20" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="22" cy="22" r="12" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="22" cy="22" r="5" fill="currentColor" />
+            <path d="M22 2 L22 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M22 36 L22 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M2 22 L8 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M36 22 L42 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Dee's Lens</span>
+          <span class="logo-tagline">Photography</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#booking" class="nav-link nav-cta">Book a Session</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1800&q=80&auto=format&fit=crop"
+        alt="Wedding photography hero" class="hero-img hero-img--active" data-index="0" />
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1800&q=80&auto=format&fit=crop"
+        alt="Couple portrait hero" class="hero-img" data-index="1" />
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1800&q=80&auto=format&fit=crop"
+        alt="Event photography hero" class="hero-img" data-index="2" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1 class="hero-title">Dee's <em>Lens</em></h1>
+      <p class="hero-subtitle">Crafting timeless stories through the art of photography</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn--light">View Portfolio</a>
+        <a href="#booking" class="btn btn--outline-light">Book a Session</a>
+      </div>
+    </div>
+
+    <div class="hero-dots" role="tablist" aria-label="Hero slideshow">
+      <button class="hero-dot hero-dot--active" role="tab" aria-selected="true" aria-label="Slide 1"
+        data-slide="0"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-slide="1"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-slide="2"></button>
+    </div>
+  </section>
+
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=700&q=80&auto=format&fit=crop"
+              alt="Photographer at work" loading="lazy" />
+          </div>
+          <div class="about-img-accent">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=500&q=80&auto=format&fit=crop"
+              alt="Camera close-up" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">7+</span>
+            <span class="badge-text">Years of<br>Passion</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">Every frame tells<br><em>a story worth keeping</em></h2>
+          <p class="about-lead">Hi, I'm Dee — a passionate photographer based in Lagos, Nigeria, with a love for
+            capturing genuine emotion and fleeting beauty.</p>
+          <p class="about-body">From intimate wedding ceremonies to vibrant birthday celebrations and electric events, I
+            bring an artistic eye and a warm presence to every shoot. I believe photography is more than pictures — it's
+            about preserving the feeling of a moment forever.</p>
+          <div class="about-skills">
+            <div class="skill-tag">Wedding Photography</div>
+            <div class="skill-tag">Portrait Sessions</div>
+            <div class="skill-tag">Event Coverage</div>
+            <div class="skill-tag">Birthday Shoots</div>
+            <div class="skill-tag">Landscape</div>
+            <div class="skill-tag">Fashion</div>
+          </div>
+          <a href="#booking" class="btn btn--dark">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="portfolio" class="portfolio section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title">Stories I've <em>Captured</em></h2>
+        <p class="section-sub">Browse through my work across different photography styles and occasions</p>
+      </div>
+      <div class="portfolio-filters" role="group" aria-label="Filter portfolio by category">
+        <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wedding">Wedding</button>
+        <button class="filter-btn" data-filter="birthday">Birthday</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="portrait">Portrait</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- Wedding -->
+        <div class="port-item" data-category="wedding">
+          <div class="port-inner">
+            <img
+              src="https://images.unsplash.com/photo-1606216836549-f60d04e4a20b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"
+              alt="Wedding ceremony outdoor" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Wedding</span>
+                <h3>Couple Outdor Shoot</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Outdoor Ceremony photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item" data-category="wedding">
+          <div class="port-inner">
+            <img
+              src="https://images.unsplash.com/photo-1639330693395-0944b5bef0c7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wedding couple first dance" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Wedding</span>
+                <h3>First Dance</h3>
+              </div>
+              <button class="port-zoom" aria-label="View First Dance photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item port-item--tall" data-category="wedding">
+          <div class="port-inner">
+            <img
+              src="https://images.unsplash.com/photo-1591980339459-9c60eddf146e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wedding couple portrait" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Wedding</span>
+                <h3>Wedding Afterparty</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Golden Hour Couple photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Birthday -->
+        <div class="port-item" data-category="birthday">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700&q=80&auto=format&fit=crop"
+              alt="Birthday celebration with balloons" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Birthday</span>
+                <h3>Birthday Cake</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Balloon Celebration photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item" data-category="birthday">
+          <div class="port-inner">
+            <img
+              src="https://images.unsplash.com/photo-1544155892-b2b6c64204fc?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Birthday celebration with balloons" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Birthday</span>
+                <h3>Birthday Party</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Balloon Celebration photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item port-item--wide" data-category="birthday">
+          <div class="port-inner">
+            <img
+              src="https://images.unsplash.com/photo-1482731910308-31e96e5d1d28?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Birthday cake candles" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Birthday</span>
+                <h3>Make a Wish</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Make a Wish photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Events -->
+        <div class="port-item" data-category="events">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=80&auto=format&fit=crop"
+              alt="Corporate event crowd" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Events</span>
+                <h3>Corporate Gala</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Corporate Gala photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item port-item--tall" data-category="events">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=80&auto=format&fit=crop"
+              alt="Concert event lights" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Events</span>
+                <h3>Live Event</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Live Event photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portrait -->
+        <div class="port-item" data-category="portrait">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=80&auto=format&fit=crop"
+              alt="Woman portrait natural light" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Portrait</span>
+                <h3>Natural Light Portrait</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Natural Light Portrait photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item" data-category="portrait">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80&auto=format&fit=crop"
+              alt="Male professional portrait" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Portrait</span>
+                <h3>Professional Headshot</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Professional Headshot photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lifestyle -->
+        <div class="port-item port-item--wide" data-category="lifestyle">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=900&q=80&auto=format&fit=crop"
+              alt="Family lifestyle outdoor" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Lifestyle</span>
+                <h3>Family Moments</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Family Moments photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item" data-category="lifestyle">
+          <div class="port-inner">
+            <img src="https://images.unsplash.com/photo-1502781252888-9143ba7f074e?w=700&q=80&auto=format&fit=crop"
+              alt="Couple lifestyle shoot" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Lifestyle</span>
+                <h3>Friends Forever</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Couple Session photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-item" data-category="birthday">
+          <div class="port-inner">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1726876861546-4763304ea3d7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Birthday party group shot" loading="lazy" />
+            <div class="port-overlay">
+              <div class="port-meta"><span class="port-cat">Birthday</span>
+                <h3>Birthday Bash</h3>
+              </div>
+              <button class="port-zoom" aria-label="View Birthday Bash photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section">
+    <div class="services-bg-art" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header section-header--light">
+        <div class="section-tag section-tag--light">What I Offer</div>
+        <h2 class="section-title section-title--light">Services &amp; <em>Packages</em></h2>
+        <p class="section-sub section-sub--light">Tailored photography experiences for every milestone</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" tabindex="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 8C15.163 8 8 15.163 8 24s7.163 16 16 16 16-7.163 16-16S32.837 8 24 8z" stroke="currentColor"
+                stroke-width="1.5" />
+              <path d="M18 24l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M12 12l4 4M36 12l-4 4M24 6V2M24 46v-4M6 24H2M46 24h-4" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3 class="service-title">Wedding Photography</h3>
+          <p class="service-desc">From the first look to the last dance — I capture every precious moment of your
+            special day with cinematic elegance.</p>
+          <ul class="service-includes">
+            <li>Full-day coverage</li>
+            <li>Edited digital gallery</li>
+            <li>Engagement pre-shoot</li>
+            <li>Print-ready files</li>
+          </ul>
+          <a href="#booking" class="service-link">Book Now →</a>
+        </div>
+
+        <div class="service-card service-card--featured" tabindex="0">
+          <div class="service-badge-feat">Most Popular</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 6l3.09 9.51H37l-8.09 5.87 3.09 9.51L24 25.02l-8 5.87 3.09-9.51L11 15.51h9.91z"
+                stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <circle cx="24" cy="34" r="8" stroke="currentColor" stroke-width="1.5" />
+              <path d="M24 30v4l2.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="service-title">Birthday Shoots</h3>
+          <p class="service-desc">Celebrate in style! Whether it's a milestone or an intimate gathering, I'll make sure
+            every laugh and memory is preserved beautifully.</p>
+          <ul class="service-includes">
+            <li>2–4 hour session</li>
+            <li>Studio or outdoor options</li>
+            <li>Themed setups available</li>
+            <li>Same-week delivery</li>
+          </ul>
+          <a href="#booking" class="service-link">Book Now →</a>
+        </div>
+
+        <div class="service-card" tabindex="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="6" y="14" width="36" height="26" rx="3" stroke="currentColor" stroke-width="1.5" />
+              <path d="M16 14V10a2 2 0 012-2h12a2 2 0 012 2v4" stroke="currentColor" stroke-width="1.5" />
+              <path d="M24 24v6M21 27h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3 class="service-title">Events Coverage</h3>
+          <p class="service-desc">Corporate launches, family gatherings, concerts, or cultural celebrations — I document
+            events with energy and precision.</p>
+          <ul class="service-includes">
+            <li>Multi-hour coverage</li>
+            <li>Candid &amp; posed shots</li>
+            <li>High-res delivery</li>
+            <li>Quick turnaround</li>
+          </ul>
+          <a href="#booking" class="service-link">Book Now →</a>
+        </div>
+
+        <div class="service-card" tabindex="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="1.5" />
+              <path d="M8 40c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3 class="service-title">Portrait Sessions</h3>
+          <p class="service-desc">Professional headshots, personal branding, or expressive fine-art portraits. I help
+            you look and feel your absolute best.</p>
+          <ul class="service-includes">
+            <li>1–2 hour session</li>
+            <li>Wardrobe guidance</li>
+            <li>Studio or location</li>
+            <li>Retouched selects</li>
+          </ul>
+          <a href="#booking" class="service-link">Book Now →</a>
+        </div>
+
+        <div class="service-card" tabindex="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="8" y="10" width="32" height="28" rx="3" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="35" cy="15" r="2" fill="currentColor" />
+            </svg>
+          </div>
+          <h3 class="service-title">Lifestyle &amp; Fashion</h3>
+          <p class="service-desc">Creative editorial shoots for brands, influencers, or personal projects. Vibrant,
+            intentional, and story-driven imagery.</p>
+          <ul class="service-includes">
+            <li>Concept development</li>
+            <li>Styling consultation</li>
+            <li>Multiple looks</li>
+            <li>Commercial licensing</li>
+          </ul>
+          <a href="#booking" class="service-link">Book Now →</a>
+        </div>
+
+        <div class="service-card service-card--custom" tabindex="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 6v36M6 24h36" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" />
+            </svg>
+          </div>
+          <h3 class="service-title">Custom Package</h3>
+          <p class="service-desc">Have something unique in mind? Let's build a package tailored exactly to your vision,
+            timeline, and budget.</p>
+          <ul class="service-includes">
+            <li>Flexible scheduling</li>
+            <li>Negotiable rates</li>
+            <li>Any theme or style</li>
+            <li>Fully personalised</li>
+          </ul>
+          <a href="#booking" class="service-link">Get a Quote →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Kind Words</div>
+        <h2 class="section-title">What Clients <em>Say</em></h2>
+      </div>
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testi-quote">"Dee captured our wedding day so perfectly — every glance, every tear, every laugh. The
+            photos feel like we're reliving the day all over again."</p>
+          <div class="testi-author">
+            <img
+              src="https://images.unsplash.com/photo-1646685664782-9bd79f4829aa?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Amara & Kofi" loading="lazy" />
+            <div>
+              <strong>Amara &amp; Kofi</strong>
+              <span>Wedding, 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testi-quote">"My birthday shoot was an absolute dream! Dee made me feel so comfortable and the
+            photos came out stunning. Will definitely book again."</p>
+          <div class="testi-author">
+            <img
+              src="https://images.unsplash.com/photo-1534083220759-4c3c00112ea0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Lizzy" loading="lazy" />
+            <div>
+              <strong>Lizzy</strong>
+              <span>Birthday Shoot, 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testi-quote">"We hired Dee for our company's product launch event. The coverage was professional,
+            comprehensive, and delivered ahead of schedule. Impressive."</p>
+          <div class="testi-author">
+            <img
+              src="https://images.unsplash.com/photo-1616805765352-beedbad46b2a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Emeka Okonkwo" loading="lazy" />
+            <div>
+              <strong>Emeka Okonkwo</strong>
+              <span>Corporate Event, 2025</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testi-quote">"The portrait session was incredible. Dee's eye for light and composition is unmatched.
+            I've never felt more confident in photos — simply amazing."</p>
+          <div class="testi-author">
+            <img
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&q=80&auto=format&fit=crop&crop=face"
+              alt="Zara M." loading="lazy" />
+            <div>
+              <strong>Zara M.</strong>
+              <span>Portrait Session, 2025</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="testi-nav" role="group" aria-label="Testimonial navigation">
+        <button class="testi-btn" id="testiPrev" aria-label="Previous testimonial">←</button>
+        <button class="testi-btn" id="testiNext" aria-label="Next testimonial">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING ===== -->
+  <section id="booking" class="booking section">
+    <div class="container">
+      <div class="booking-grid">
+        <div class="booking-info">
+          <div class="section-tag">Book a Session</div>
+          <h2 class="section-title">Let's Create<br><em>Something Beautiful</em></h2>
+          <p class="booking-body">Ready to book your session or have questions? Fill out the form and I'll get back to
+            you within 24 hours. You can also reach me directly through the links below.</p>
+          <div class="contact-methods">
+            <a href="mailto:deeslens@gmail.com" class="contact-method" id="contactEmail" aria-label="Send email to Dee">
+              <div class="contact-icon contact-icon--email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email Me</span>
+                <span class="contact-val">deeslens@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.instagram.com/deeslens" target="_blank" rel="noopener noreferrer"
+              class="contact-method" id="contactInstagram" aria-label="Visit Dee's Instagram">
+              <div class="contact-icon contact-icon--ig">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-val">@deeslens</span>
+              </div>
+            </a>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener noreferrer" class="contact-method"
+              id="contactWhatsapp" aria-label="Chat on WhatsApp">
+              <div class="contact-icon contact-icon--wa">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path
+                    d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-val">+234 800 000 0000</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Full Name *</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Your full name" required
+                  autocomplete="name" />
+                <span class="form-error" id="errorName"></span>
+              </div>
+              <div class="form-group">
+                <label for="clientEmail">Email Address *</label>
+                <input type="email" id="clientEmail" name="clientEmail" placeholder="your@email.com" required
+                  autocomplete="email" />
+                <span class="form-error" id="errorEmail"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="clientPhone" name="clientPhone" placeholder="+234 800 000 0000" required
+                  autocomplete="tel" />
+                <span class="form-error" id="errorPhone"></span>
+              </div>
+              <div class="form-group">
+                <label for="sessionDate">Preferred Date *</label>
+                <input type="date" id="sessionDate" name="sessionDate" required />
+                <span class="form-error" id="errorDate"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Type of Photography *</label>
+              <div class="photo-types" role="group" aria-label="Select photography type">
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Wedding" /> <span>💍 Wedding</span>
+                </label>
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Birthday" /> <span>🎂 Birthday</span>
+                </label>
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Events" /> <span>🎉 Events</span>
+                </label>
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Portrait" /> <span>👨 Portrait</span>
+                </label>
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Lifestyle" /> <span>✨ Lifestyle</span>
+                </label>
+                <label class="type-chip">
+                  <input type="radio" name="photoType" value="Other" id="typeOther" /> <span>🌟 Other</span>
+                </label>
+              </div>
+              <span class="form-error" id="errorType"></span>
+            </div>
+            <div class="form-group" id="otherTypeGroup" style="display:none;">
+              <label for="otherTypeText">Please describe *</label>
+              <input type="text" id="otherTypeText" name="otherTypeText"
+                placeholder="Tell me about your photography needs..." />
+              <span class="form-error" id="errorOther"></span>
+            </div>
+            <div class="form-group">
+              <label for="sessionLocation">Location / Venue</label>
+              <input type="text" id="sessionLocation" name="sessionLocation" placeholder="City or venue name"
+                autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="sessionBudget">Budget Range *</label>
+              <select id="sessionBudget" name="sessionBudget" required>
+                <option value="" disabled selected>Select your budget</option>
+                <option value="Under ₦50,000">Under ₦50,000</option>
+                <option value="₦50,000 – ₦100,000">₦50,000 – ₦100,000</option>
+                <option value="₦100,000 – ₦200,000">₦100,000 – ₦200,000</option>
+                <option value="₦200,000 – ₦500,000">₦200,000 – ₦500,000</option>
+                <option value="₦500,000+">₦500,000+</option>
+                <option value="Open to Discussion">Open to Discussion</option>
+              </select>
+              <span class="form-error" id="errorBudget"></span>
+            </div>
+            <div class="form-group">
+              <label for="sessionMessage">Additional Details</label>
+              <textarea id="sessionMessage" name="sessionMessage" rows="4"
+                placeholder="Tell me more about your vision, theme, number of guests, or any special requests..."></textarea>
+            </div>
+            <div class="form-group">
+              <label>Send Booking Inquiry Via</label>
+              <div class="send-via" role="group" aria-label="Select sending method">
+                <label class="via-chip">
+                  <input type="radio" name="sendVia" value="email" checked /> <span> Email</span>
+                </label>
+                <label class="via-chip">
+                  <input type="radio" name="sendVia" value="whatsapp" /> <span> WhatsApp</span>
+                </label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--dark btn--full" id="submitBtn">
+              <span class="btn-text">Send Booking Inquiry</span>
+              <span class="btn-icon">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo logo--light" aria-label="Dee's Lens Home">
+            <div class="logo-icon">
+              <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="22" cy="22" r="20" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="22" cy="22" r="12" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="22" cy="22" r="5" fill="currentColor" />
+                <path d="M22 2 L22 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M22 36 L22 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M2 22 L8 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M36 22 L42 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Dee's Lens</span>
+              <span class="logo-tagline">Photography</span>
+            </div>
+          </a>
+          <p class="footer-desc">Capturing life's most beautiful moments with artistry, warmth, and intention.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/deeslens" target="_blank" rel="noopener noreferrer" class="social-btn"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://wa.me/2348179274913" target="_blank" rel="noopener noreferrer" class="social-btn"
+              aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path
+                  d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg>
+            </a>
+            <a href="mailto:deeslens@gmail.com" class="social-btn" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#booking">Book a Session</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="#booking">Wedding Photography</a></li>
+            <li><a href="#booking">Birthday Shoots</a></li>
+            <li><a href="#booking">Events Coverage</a></li>
+            <li><a href="#booking">Portrait Sessions</a></li>
+            <li><a href="#booking">Lifestyle &amp; Fashion</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Contact</h4>
+          <ul role="list">
+            <li><a href="mailto:deeslens@gmail.com">deeslens@gmail.com</a></li>
+            <li><a href="https://wa.me/2348179274913">+234 800 000 0000</a></li>
+            <li><a href="https://instagram.com/deeslens">@deeslens</a></li>
+            <li>Lagos, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> Dee's Lens Photography. All rights reserved.</p>
+        <p class="footer-credit">Crafted with ❤️ for every frame</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+    <button class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+    <button class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next photo">›</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
